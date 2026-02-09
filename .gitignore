@@ -1,0 +1,29 @@
+# Claude Code 설정
+.claude/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# 환경 변수
+.env
+.env.local
+.env*.local
+
+# 로그
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
